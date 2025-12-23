@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="navbar">
+            <a href="#featured">Aboutme</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Contacts">Contacts</a>
+    </div>
+    
+    <header>
+        <h1>Aung Myin Tun Soe</h1>
+        <p> An asipring enterprise dev!</p>
+        
+                    
+    </header>
+
+    <section class="featured-section" id="featured">
+        <h2>About Me</h2>
+        <p>I know a little bit of Python and Postgres.</p>
+        <p class="highlight-text">Current goal: Deploy my first site</p>
+
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <p><strong>Languages:</strong> Python, SQL (PostgreSQL), HTML/CSS, JavaScript (Learning)</p>
+        <p><strong>Tools:</strong> Git, VS Code, PostgreSQL, Command Line</p>
+        <p><strong>Concepts:</strong> REST APIs, Database Design, Responsive Design</p>
+        <p><strong>Currently Learning:</strong> Full Stack Development (MERN/PERN), Deployment</p>
+    </section>
+
+    <section id="Projects">
+    <h2>Projects</h2>
+    
+    <div class="project-dropdown">
+        <button class="project-btn">+ Portfolio Website</button>
+        <div class="project-desc">
+            <p>My first hand-coded website using HTML, CSS, and JavaScript. Learning responsive design.</p>
+            <p><strong>Tech:</strong> HTML5, CSS3, JavaScript</p>
+        </div>
+    </div>
+    
+    <div class="project-dropdown">
+        <button class="project-btn">+ Python Scripts</button>
+        <div class="project-desc">
+            <p>Various automation scripts and data processing tools.</p>
+            <p><strong>Tech:</strong> Python, Pandas, APIs</p>
+        </div>
+    </div>
+    
+    <div class="project-dropdown">
+        <button class="project-btn">+ Future Full Stack App</button>
+        <div class="project-desc">
+            <p>Planning to build a complete web application with database and user authentication.</p>
+            <p><strong>Tech:</strong> MERN/PERN Stack (To Learn)</p>
+        </div>
+    </div>
+</section>
+
+    <section id="Contacts">
+        <h2>Contacts</h2>
+        <p><a href="https://github.com/aungmyintunsoe">Github</a></p>
+        <button id="contact-btn-1">Say hi</button>
+        <p id="contact-message"></p>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
